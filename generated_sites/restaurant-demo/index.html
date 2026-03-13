@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Riverstone Kitchen</title>
+  <style>
+    :root { --bg:#fff8f1; --ink:#201714; --accent:#b45309; --panel:#ffffff; --muted:#6b5d56; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family: Georgia, serif; color:var(--ink); background:linear-gradient(180deg,#fff8f1,#f4ede6); }
+    .wrap { width:min(1120px,92%); margin:0 auto; }
+    header, section, footer { padding:1.2rem 0; }
+    .hero { padding:4rem 0 2rem; display:grid; gap:2rem; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); align-items:center; }
+    .panel { background:var(--panel); border-radius:24px; padding:1.4rem; box-shadow:0 18px 40px rgba(32,23,20,.08); }
+    .btn { display:inline-block; padding:.8rem 1.1rem; border-radius:999px; background:var(--accent); color:#fff; text-decoration:none; font-weight:700; }
+    .grid { display:grid; gap:1rem; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); }
+    iframe { width:100%; min-height:280px; border:0; border-radius:18px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header><strong>Riverstone Kitchen</strong></header>
+    <section class="hero">
+      <div>
+        <p>Neighborhood dining</p>
+        <h1>Fresh food, warm space, easy reservations.</h1>
+        <p>Riverstone Kitchen serves seasonal plates, family favorites, and private dinner experiences.</p>
+        <a class="btn" href="https://wa.me/919876543210" target="_blank" rel="noopener">Book on WhatsApp</a>
+      </div>
+      <div class="panel">
+        <h2>Menu Highlights</h2>
+        <p>Wood-fired mains, chef specials, weekend brunch, and group bookings.</p>
+      </div>
+    </section>
+    <section class="grid">
+      <div class="panel"><h2>Services</h2><p>Dine-in, takeaway, catering, party reservations.</p></div>
+      <div class="panel"><h2>About</h2><p>A local restaurant concept designed for relaxed meals and memorable evenings.</p></div>
+    </section>
+    <section class="panel"><h2>Contact</h2><p>Call: +91 9876543210</p><p>24 Lake View Road, Kolkata</p></section>
+    <section class="panel"><h2>Find Us</h2><iframe src="https://maps.google.com/maps?q=24%20Lake%20View%20Road%20Kolkata&output=embed" loading="lazy"></iframe></section>
+    <footer><p>Demo website by SnapSite</p></footer>
+  </div>
+</body>
+</html>
